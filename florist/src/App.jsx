@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import Categories from "./components/Categories.jsx";
+import GardenAnimals from "./components/GardenAnimals.jsx";
 import ShopInfo from "./components/ShopInfo.jsx";
 import Footer from "./components/Footer.jsx";
 
@@ -35,6 +36,7 @@ function App() {
           <>
             <Hero slides={data.slides} />
             <Categories categories={data.categories} />
+            <GardenAnimals />
             <ShopInfo shop={data.shop} />
           </>
         )}
